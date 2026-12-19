@@ -1,0 +1,8 @@
+/build/
+/database/*.db
+/database/*.db-shm
+/database/*.db-wal
+/.vs/
+/.vscode/
+*.user
+*.suo

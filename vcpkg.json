@@ -1,0 +1,5 @@
+{
+  "name": "campus-parking-management",
+  "version-string": "1.0.0",
+  "dependencies": ["crow", "nlohmann-json", "sqlite3", "openssl", "gtest"]
+}

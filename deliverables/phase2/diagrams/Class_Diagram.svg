@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2945" height="1416" viewBox="0 0 2945 1416"><defs><marker id="a" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#334155"/></marker></defs><style>text{font-family:Arial,sans-serif;font-size:13px;fill:#17212b}.name{font-weight:bold;font-size:15px}</style><rect width="100%" height="100%" fill="white"/>
+<line x1="150" y1="943" x2="1305" y2="672" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="480" y1="961" x2="1305" y2="672" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="810" y1="961" x2="1305" y2="672" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1140" y1="934" x2="1305" y2="672" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1470" y1="939" x2="1305" y2="672" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1800" y1="930" x2="1305" y2="672" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="2130" y1="921" x2="1305" y2="672" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="2460" y1="943" x2="1305" y2="672" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="2130" y1="325" x2="1800" y2="374" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="480" y1="85" x2="810" y2="54" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="480" y1="85" x2="150" y2="76" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1305" y1="672" x2="2790" y2="650" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1305" y1="672" x2="1800" y2="374" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1800" y1="374" x2="2790" y2="650" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1800" y1="374" x2="480" y2="85" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1800" y1="374" x2="1800" y2="45" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1305" y1="672" x2="810" y2="347" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="810" y1="347" x2="480" y2="325" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="2790" y1="1286" x2="2790" y2="650" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="2460" y1="943" x2="2790" y2="1286" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="2790" y1="1286" x2="2130" y2="1250" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="2130" y1="921" x2="2130" y2="1250" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="150" y1="943" x2="150" y2="76" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1470" y1="939" x2="1635" y2="1263" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1800" y1="930" x2="1635" y2="1263" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="1210" y="598" width="190" height="148" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="1210" y="598" width="190" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="1218" y="617">User</text>
+<text x="1218" y="643">- userId: std::string</text>
+<text x="1218" y="660">- name: std::string</text>
+<text x="1218" y="677">- email: std::string</text>
+<text x="1218" y="694">- passwordHash: std::string (PBKDF2 hash)</text>
+<text x="1218" y="717">+ login(): bool</text>
+<text x="1218" y="734">+ logout(): void</text>
+<text x="1218" y="751">+ roleName(): std::string {abstract}</text>
+<rect x="382.5" y="896" width="195" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="382.5" y="896" width="195" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="390.5" y="915">Student</text>
+<text x="390.5" y="941">- studentId: std::string</text>
+<text x="390.5" y="964">+ applyForPermit(): Permit</text>
+<text x="390.5" y="981">+ payFine(v)</text>
+<text x="390.5" y="998">+ viewAvailability(): int</text>
+<text x="390.5" y="1015">+ submitAppeal(v): Appeal</text>
+<text x="390.5" y="1032">+ roleName(): std::string</text>
+<rect x="712.5" y="896" width="195" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="712.5" y="896" width="195" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="720.5" y="915">Faculty</text>
+<text x="720.5" y="941">- staffId: std::string</text>
+<text x="720.5" y="964">+ applyForPermit(): Permit</text>
+<text x="720.5" y="981">+ payFine(v)</text>
+<text x="720.5" y="998">+ viewAvailability(): int</text>
+<text x="720.5" y="1015">+ submitAppeal(v): Appeal</text>
+<text x="720.5" y="1032">+ roleName(): std::string</text>
+<rect x="999.5" y="896" width="281" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="999.5" y="896" width="281" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="1007.5" y="915">Visitor</text>
+<text x="1007.5" y="941">- visitstd::string: std::string</text>
+<text x="1007.5" y="964">+ requestVisitorPermit(): VisitorPermit</text>
+<text x="1007.5" y="981">+ roleName(): std::string</text>
+<rect x="2346" y="896" width="228" height="94" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="2346" y="896" width="228" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="2354" y="915">EnforcementOfficer</text>
+<text x="2354" y="941">- badgeNumber: std::string</text>
+<text x="2354" y="964">+ checkPermit(plate): bool</text>
+<text x="2354" y="981">+ recordViolation(v): Violation</text>
+<text x="2354" y="998">+ roleName(): std::string</text>
+<rect x="36" y="896" width="228" height="94" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="36" y="896" width="228" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="44" y="915">GateOfficer</text>
+<text x="44" y="941">- badgeNumber: std::string</text>
+<text x="44" y="964">+ verifyPermit(qrCode): bool</text>
+<text x="44" y="981">+ overrideGate(g)</text>
+<text x="44" y="998">+ roleName(): std::string</text>
+<rect x="1372.5" y="896" width="195" height="86" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="1372.5" y="896" width="195" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="1380.5" y="915">SystemAdministrator</text>
+<text x="1380.5" y="941">+ managePermissions(u)</text>
+<text x="1380.5" y="958">+ configureZone(z)</text>
+<text x="1380.5" y="975">+ generateReport(): Report</text>
+<text x="1380.5" y="992">+ roleName(): std::string</text>
+<rect x="1702.5" y="896" width="195" height="68" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="1702.5" y="896" width="195" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="1710.5" y="915">ParkingManager</text>
+<text x="1710.5" y="941">+ allocateQuota(z)</text>
+<text x="1710.5" y="958">+ generateReport(): Report</text>
+<text x="1710.5" y="975">+ roleName(): std::string</text>
+<rect x="2029" y="896" width="202" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="2029" y="896" width="202" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="2037" y="915">AppealsReviewer</text>
+<text x="2037" y="941">+ decideAppeal(a, accepted)</text>
+<text x="2037" y="958">+ roleName(): std::string</text>
+<rect x="2695" y="598" width="190" height="104" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="2695" y="598" width="190" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="2703" y="617">Vehicle</text>
+<text x="2703" y="643">- plateNumber: std::string</text>
+<text x="2703" y="660">- make: std::string</text>
+<text x="2703" y="677">- model: std::string</text>
+<text x="2703" y="694">- color: std::string</text>
+<rect x="1705" y="300" width="190" height="148" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="1705" y="300" width="190" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="1713" y="319">Permit</text>
+<text x="1713" y="345">- permitId: std::string</text>
+<text x="1713" y="362">- qrCode: std::string</text>
+<text x="1713" y="379">- issuestd::string: std::string</text>
+<text x="1713" y="396">- expirystd::string: std::string</text>
+<text x="1713" y="413">- isPaid: bool</text>
+<text x="1713" y="430">- vehicle: std::shared_ptr&lt;Vehicle&gt;</text>
+<text x="1713" y="447">- zone: std::shared_ptr&lt;ParkingZone&gt;</text>
+<text x="1713" y="470">+ isValid(): bool</text>
+<rect x="2035" y="300" width="190" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="2035" y="300" width="190" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="2043" y="319">VisitorPermit</text>
+<text x="2043" y="345">- hours: int</text>
+<rect x="379" y="20" width="202" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="379" y="20" width="202" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="387" y="39">ParkingZone</text>
+<text x="387" y="65">- zoneId: std::string</text>
+<text x="387" y="82">- name: std::string</text>
+<text x="387" y="99">- capacity: int</text>
+<text x="387" y="116">- occupied: int</text>
+<text x="387" y="133">- fee: double</text>
+<text x="387" y="150">- allocatedQuota: int</text>
+<text x="387" y="173">+ getAvailableSpaces(): int</text>
+<rect x="715" y="20" width="190" height="68" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="715" y="20" width="190" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="723" y="39">ParkingSpace</text>
+<text x="723" y="65">- spaceNumber: std::string</text>
+<text x="723" y="82">- isFree: bool</text>
+<rect x="55" y="20" width="190" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="55" y="20" width="190" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="63" y="39">Gate</text>
+<text x="63" y="65">- gateId: std::string</text>
+<text x="63" y="82">- isOpen: bool</text>
+<text x="63" y="105">+ open()</text>
+<text x="63" y="122">+ close()</text>
+<rect x="2695" y="1216" width="190" height="140" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="2695" y="1216" width="190" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="2703" y="1235">Violation</text>
+<text x="2703" y="1261">- violationId: std::string</text>
+<text x="2703" y="1278">- type: std::string</text>
+<text x="2703" y="1295">- date: std::string</text>
+<text x="2703" y="1312">- fineAmount: double</text>
+<text x="2703" y="1329">- isPaid: bool</text>
+<text x="2703" y="1346">- evidencePhoto: std::string</text>
+<rect x="2035" y="1216" width="190" height="68" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="2035" y="1216" width="190" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="2043" y="1235">Appeal</text>
+<text x="2043" y="1261">- reason: std::string</text>
+<text x="2043" y="1278">- status: std::string</text>
+<rect x="715" y="300" width="190" height="94" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="715" y="300" width="190" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="723" y="319">Notification</text>
+<text x="723" y="345">- message: std::string</text>
+<text x="723" y="362">- sentAt: std::string</text>
+<text x="723" y="385">+ send()</text>
+<rect x="1540" y="1216" width="190" height="94" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="1540" y="1216" width="190" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="1548" y="1235">Report</text>
+<text x="1548" y="1261">- reportType: std::string</text>
+<text x="1548" y="1278">- period: std::string</text>
+<text x="1548" y="1301">+ generate()</text>
+<rect x="1686" y="20" width="228" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="1686" y="20" width="228" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="1694" y="39">StudentInformationSystem</text>
+<text x="1694" y="65">+ verifyEnrollment(id): bool</text>
+<rect x="359.5" y="300" width="241" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/><rect x="359.5" y="300" width="241" height="28" fill="#dbeafe" stroke="#334155"/><text class="name" x="367.5" y="319">NotificationGateway</text>
+<text x="367.5" y="345">+ sendMessage(user, msg): bool</text>
+</svg>

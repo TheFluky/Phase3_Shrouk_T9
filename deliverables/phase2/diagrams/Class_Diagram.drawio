@@ -1,0 +1,417 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Class diagram" id="pg1">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c_User" value="&lt;i&gt;User&lt;/i&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1210.0" y="598" width="190" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="c_User_a" value="- userId: std::string&lt;br&gt;- name: std::string&lt;br&gt;- email: std::string&lt;br&gt;- passwordHash: std::string (PBKDF2 hash)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_User">
+          <mxGeometry y="26" width="190" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="c_User_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_User">
+          <mxGeometry y="98" width="190" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_User_o" value="+ login(): bool&lt;br&gt;+ logout(): void&lt;br&gt;+ roleName(): std::string {abstract}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_User">
+          <mxGeometry y="106" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Student" value="Student" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="382.5" y="896" width="195" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Student_a" value="- studentId: std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Student">
+          <mxGeometry y="26" width="195" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Student_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_Student">
+          <mxGeometry y="44" width="195" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Student_o" value="+ applyForPermit(): Permit&lt;br&gt;+ payFine(v)&lt;br&gt;+ viewAvailability(): int&lt;br&gt;+ submitAppeal(v): Appeal&lt;br&gt;+ roleName(): std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Student">
+          <mxGeometry y="52" width="195" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Faculty" value="Faculty" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="712.5" y="896" width="195" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Faculty_a" value="- staffId: std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Faculty">
+          <mxGeometry y="26" width="195" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Faculty_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_Faculty">
+          <mxGeometry y="44" width="195" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Faculty_o" value="+ applyForPermit(): Permit&lt;br&gt;+ payFine(v)&lt;br&gt;+ viewAvailability(): int&lt;br&gt;+ submitAppeal(v): Appeal&lt;br&gt;+ roleName(): std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Faculty">
+          <mxGeometry y="52" width="195" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Visitor" value="Visitor" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="999.5" y="896" width="281" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Visitor_a" value="- visitstd::string: std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Visitor">
+          <mxGeometry y="26" width="281" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Visitor_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_Visitor">
+          <mxGeometry y="44" width="281" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Visitor_o" value="+ requestVisitorPermit(): VisitorPermit&lt;br&gt;+ roleName(): std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Visitor">
+          <mxGeometry y="52" width="281" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_EnforcementOfficer" value="EnforcementOfficer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="2346.0" y="896" width="228" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="c_EnforcementOfficer_a" value="- badgeNumber: std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_EnforcementOfficer">
+          <mxGeometry y="26" width="228" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_EnforcementOfficer_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_EnforcementOfficer">
+          <mxGeometry y="44" width="228" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_EnforcementOfficer_o" value="+ checkPermit(plate): bool&lt;br&gt;+ recordViolation(v): Violation&lt;br&gt;+ roleName(): std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_EnforcementOfficer">
+          <mxGeometry y="52" width="228" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_GateOfficer" value="GateOfficer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="36.0" y="896" width="228" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="c_GateOfficer_a" value="- badgeNumber: std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_GateOfficer">
+          <mxGeometry y="26" width="228" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_GateOfficer_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_GateOfficer">
+          <mxGeometry y="44" width="228" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_GateOfficer_o" value="+ verifyPermit(qrCode): bool&lt;br&gt;+ overrideGate(g)&lt;br&gt;+ roleName(): std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_GateOfficer">
+          <mxGeometry y="52" width="228" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_SystemAdministrator" value="SystemAdministrator" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1372.5" y="896" width="195" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="c_SystemAdministrator_o" value="+ managePermissions(u)&lt;br&gt;+ configureZone(z)&lt;br&gt;+ generateReport(): Report&lt;br&gt;+ roleName(): std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_SystemAdministrator">
+          <mxGeometry y="26" width="195" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ParkingManager" value="ParkingManager" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1702.5" y="896" width="195" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ParkingManager_o" value="+ allocateQuota(z)&lt;br&gt;+ generateReport(): Report&lt;br&gt;+ roleName(): std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_ParkingManager">
+          <mxGeometry y="26" width="195" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_AppealsReviewer" value="AppealsReviewer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="2029.0" y="896" width="202" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c_AppealsReviewer_o" value="+ decideAppeal(a, accepted)&lt;br&gt;+ roleName(): std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_AppealsReviewer">
+          <mxGeometry y="26" width="202" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Vehicle" value="Vehicle" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="2695.0" y="598" width="190" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Vehicle_a" value="- plateNumber: std::string&lt;br&gt;- make: std::string&lt;br&gt;- model: std::string&lt;br&gt;- color: std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Vehicle">
+          <mxGeometry y="26" width="190" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Permit" value="Permit" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1705.0" y="300" width="190" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Permit_a" value="- permitId: std::string&lt;br&gt;- qrCode: std::string&lt;br&gt;- issuestd::string: std::string&lt;br&gt;- expirystd::string: std::string&lt;br&gt;- isPaid: bool&lt;br&gt;- vehicle: std::shared_ptr&amp;lt;Vehicle&amp;gt;&lt;br&gt;- zone: std::shared_ptr&amp;lt;ParkingZone&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Permit">
+          <mxGeometry y="26" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Permit_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_Permit">
+          <mxGeometry y="116" width="190" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Permit_o" value="+ isValid(): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Permit">
+          <mxGeometry y="124" width="190" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_VisitorPermit" value="VisitorPermit" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="2035.0" y="300" width="190" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c_VisitorPermit_a" value="- hours: int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_VisitorPermit">
+          <mxGeometry y="26" width="190" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ParkingZone" value="ParkingZone" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="379.0" y="20" width="202" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ParkingZone_a" value="- zoneId: std::string&lt;br&gt;- name: std::string&lt;br&gt;- capacity: int&lt;br&gt;- occupied: int&lt;br&gt;- fee: double&lt;br&gt;- allocatedQuota: int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_ParkingZone">
+          <mxGeometry y="26" width="202" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ParkingZone_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_ParkingZone">
+          <mxGeometry y="98" width="202" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ParkingZone_o" value="+ getAvailableSpaces(): int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_ParkingZone">
+          <mxGeometry y="106" width="202" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ParkingSpace" value="ParkingSpace" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="715.0" y="20" width="190" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ParkingSpace_a" value="- spaceNumber: std::string&lt;br&gt;- isFree: bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_ParkingSpace">
+          <mxGeometry y="26" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Gate" value="Gate" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="55.0" y="20" width="190" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Gate_a" value="- gateId: std::string&lt;br&gt;- isOpen: bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Gate">
+          <mxGeometry y="26" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Gate_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_Gate">
+          <mxGeometry y="62" width="190" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Gate_o" value="+ open()&lt;br&gt;+ close()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Gate">
+          <mxGeometry y="70" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Violation" value="Violation" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="2695.0" y="1216" width="190" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Violation_a" value="- violationId: std::string&lt;br&gt;- type: std::string&lt;br&gt;- date: std::string&lt;br&gt;- fineAmount: double&lt;br&gt;- isPaid: bool&lt;br&gt;- evidencePhoto: std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Violation">
+          <mxGeometry y="26" width="190" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Appeal" value="Appeal" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="2035.0" y="1216" width="190" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Appeal_a" value="- reason: std::string&lt;br&gt;- status: std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Appeal">
+          <mxGeometry y="26" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Notification" value="Notification" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="715.0" y="300" width="190" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Notification_a" value="- message: std::string&lt;br&gt;- sentAt: std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Notification">
+          <mxGeometry y="26" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Notification_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_Notification">
+          <mxGeometry y="62" width="190" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Notification_o" value="+ send()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Notification">
+          <mxGeometry y="70" width="190" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Report" value="Report" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1540.0" y="1216" width="190" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Report_a" value="- reportType: std::string&lt;br&gt;- period: std::string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Report">
+          <mxGeometry y="26" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Report_s" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="c_Report">
+          <mxGeometry y="62" width="190" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_Report_o" value="+ generate()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_Report">
+          <mxGeometry y="70" width="190" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_StudentInformationSystem" value="StudentInformationSystem" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1686.0" y="20" width="228" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c_StudentInformationSystem_o" value="+ verifyEnrollment(id): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_StudentInformationSystem">
+          <mxGeometry y="26" width="228" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="c_NotificationGateway" value="NotificationGateway" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="359.5" y="300" width="241" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c_NotificationGateway_o" value="+ sendMessage(user, msg): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="c_NotificationGateway">
+          <mxGeometry y="26" width="241" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="rounded=0;html=1;exitX=0.8;exitY=0;exitDx=0;exitDy=0;entryX=0.0625;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=14;" edge="1" parent="1" source="c_GateOfficer" target="c_User">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="rounded=0;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.1875;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=14;" edge="1" parent="1" source="c_Student" target="c_User">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="rounded=0;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3125;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=14;" edge="1" parent="1" source="c_Faculty" target="c_User">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="rounded=0;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.4375;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=14;" edge="1" parent="1" source="c_Visitor" target="c_User">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="rounded=0;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5625;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=14;" edge="1" parent="1" source="c_SystemAdministrator" target="c_User">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="rounded=0;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6875;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=14;" edge="1" parent="1" source="c_ParkingManager" target="c_User">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="rounded=0;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.8125;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=14;" edge="1" parent="1" source="c_AppealsReviewer" target="c_User">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" style="rounded=0;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.9375;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=14;" edge="1" parent="1" source="c_EnforcementOfficer" target="c_User">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="rounded=0;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=14;" edge="1" parent="1" source="c_VisitorPermit" target="c_Permit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" style="rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;" edge="1" parent="1" source="c_ParkingZone" target="c_ParkingSpace">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e10">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10_1" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e10">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" style="rounded=0;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;" edge="1" parent="1" source="c_ParkingZone" target="c_Gate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e11">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11_1" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e11">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" style="rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_User" target="c_Vehicle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e12">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12_1" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e12">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" style="rounded=0;html=1;exitX=0.8;exitY=0;exitDx=0;exitDy=0;entryX=0.3;entryY=1;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_User" target="c_Permit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e13">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e13">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" style="rounded=0;html=1;exitX=0.9;exitY=1;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_Permit" target="c_Vehicle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14_0" value="*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e14">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14_1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e14">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" style="rounded=0;html=1;exitX=0.2;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_Permit" target="c_ParkingZone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15_0" value="*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e15">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15_1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e15">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" style="rounded=0;html=1;exitX=0.8;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;endArrow=open;endSize=10;" edge="1" parent="1" source="c_Permit" target="c_StudentInformationSystem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" style="rounded=0;html=1;exitX=0.2;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_User" target="c_Notification">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e17">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e17">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" style="rounded=0;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;endArrow=open;endSize=10;" edge="1" parent="1" source="c_Notification" target="c_NotificationGateway">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" style="rounded=0;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_Violation" target="c_Vehicle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19_0" value="*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e19">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19_1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e19">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" style="rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.15;entryY=0;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_EnforcementOfficer" target="c_Violation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e20">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e20">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" style="rounded=0;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_Violation" target="c_Appeal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e21">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21_1" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e21">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" style="rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_AppealsReviewer" target="c_Appeal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e22">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e22">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" style="rounded=0;html=1;exitX=0.15;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_GateOfficer" target="c_Gate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23_0" value="*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e23">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23_1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e23">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" style="rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_SystemAdministrator" target="c_Report">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e24">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e24">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" style="rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;endArrow=open;endSize=10;" edge="1" parent="1" source="c_ParkingManager" target="c_Report">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e25">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=default;" vertex="1" connectable="0" parent="e25">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
